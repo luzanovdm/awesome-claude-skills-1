@@ -201,6 +201,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Tailored Resume Generator](./tailored-resume-generator/) - Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances.
 - [ship-learn-next](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next) - Skill to help iterate on what to build or learn next, based on feedback loops.
 - [tapestry](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) - Interlink and summarize related documents into knowledge networks.
+- [tetri](https://github.com/tetri-app/agent-plugin/tree/main/skills/tetri) - Query multi-currency personal finance accounts, budgets, transactions, tax estimates, and net worth forecasts via OAuth 2.1 MCP (`https://api.tetri.app/mcp`).
 
 ### Collaboration & Project Management
 
